@@ -1,0 +1,38 @@
+/*
+ * style.css — Minimal overrides for MyWebsite
+ * All primary styling is handled by Tailwind CSS (CDN)
+ */
+
+:root {
+  --crimson: #e94560;
+  --navy: #1a1a2e;
+  --ocean: #0f3460;
+}
+
+/* Page visibility — use page-active/page-hidden instead of Tailwind's 'hidden'
+   to avoid specificity conflicts */
+.page-hidden {
+  display: none !important;
+}
+
+.page-active {
+  display: block;
+  animation: pageFade 0.3s ease;
+}
+
+@keyframes pageFade {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Active nav link */
+.nav-link.active-nav {
+  background-color: var(--navy) !important;
+  color: #ffffff !important;
+}
+
+/* Input error state */
+.input-error {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.1) !important;
+}

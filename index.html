@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyWebsite</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Playfair Display"', "serif"],
+              body: ['"DM Sans"', "sans-serif"],
+            },
+            colors: {
+              navy: "#0B1120",
+              navySoft: "#111827",
+              navyCard: "#1F2937",
+              accent: "#3B82F6",
+              accentSoft: "#1E40AF",
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="font-body bg-navy text-white antialiased">
+    <!-- ================= NAVBAR ================= -->
+    <nav
+      class="sticky top-0 z-50 bg-navy/80 backdrop-blur-xl border-b border-white/5"
+    >
+      <div
+        class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-9 h-9 rounded-full bg-accent flex items-center justify-center font-bold"
+          >
+            🚀
+          </div>
+          <span class="font-display font-bold text-lg">Novaeryan</span>
+        </div>
+
+        <div class="hidden md:flex items-center gap-6 text-sm text-white/70">
+          <a href="#" data-page="home" class="nav-link">Home</a>
+          <a href="#" data-page="profile" class="nav-link">Our Profile</a>
+          <a href="#" data-page="portfolio" class="nav-link">Portfolio</a>
+          <a href="#" data-page="contact" class="nav-link">Message Us</a>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      id="mobile-menu"
+      class="hidden md:hidden bg-navySoft border-t border-white/5"
+    >
+      <div class="flex flex-col p-4 gap-4 text-white/70">
+        <a href="#" data-page="home" class="nav-link">Home</a>
+        <a href="#" data-page="profile" class="nav-link">Our Profile</a>
+        <a href="#" data-page="portfolio" class="nav-link">Portfolio</a>
+        <a href="#" data-page="contact" class="nav-link">Message Us</a>
+      </div>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="relative overflow-hidden bg-navy">
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-navy via-[#0F172A] to-[#111827]"
+      ></div>
+      <div
+        class="absolute top-[-200px] right-[-200px] w-[600px] h-[600px] bg-accent/10 rounded-full blur-[150px]"
+      ></div>
+
+      <div class="relative max-w-7xl mx-auto px-6 py-28">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div>
+            <span
+              class="inline-block bg-white/5 border border-white/10 px-4 py-1 rounded-full text-xs tracking-widest uppercase mb-6 text-white/70"
+            >
+              Digital Innovation Platform
+            </span>
+
+            <h1
+              class="font-display text-4xl md:text-5xl xl:text-6xl font-semibold mb-6"
+            >
+              Hi <span id="username" class="text-accent">Guest</span>
+            </h1>
+            <h1
+              class="font-display text-4xl md:text-5xl xl:text-6xl font-semibold leading-[1.1] mb-6"
+            >
+              Build Digital Products
+              <span class="text-accent">With Confidence</span>
+            </h1>
+
+            <p class="text-white/60 text-lg leading-relaxed max-w-lg mb-10">
+              Kami membantu organisasi dan bisnis membangun sistem digital
+              modern dengan performa tinggi dan desain profesional.
+            </p>
+
+            <div class="flex gap-4 flex-wrap">
+              <a
+                href="#"
+                class="bg-accent hover:bg-accentSoft px-8 py-4 rounded-xl font-semibold shadow-lg transition hover:-translate-y-1"
+              >
+                Get Started
+              </a>
+              <a
+                href="#"
+                class="border border-white/10 px-8 py-4 rounded-xl font-semibold text-white/80 hover:bg-white/5 transition"
+              >
+                Learn More
+              </a>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div
+              class="rounded-2xl overflow-hidden shadow-2xl border border-white/5 bg-navyCard"
+            >
+              <img src="img/home.jpg" class="w-full object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR PROFILE ================= -->
+    <section id="profile" class="bg-navySoft py-24 px-6">
+      <div class="max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="text-center mb-16">
+          <span
+            class="text-accent text-xs uppercase tracking-widest font-semibold"
+          >
+            About Company
+          </span>
+          <h2 class="font-display text-4xl mt-4 mb-6">Our Profile</h2>
+          <p class="text-white/60 max-w-3xl mx-auto leading-relaxed">
+            Kami adalah tim profesional yang berfokus pada pengembangan solusi
+            digital modern. Dengan pendekatan berbasis teknologi dan desain yang
+            matang, kami membantu organisasi berkembang melalui transformasi
+            digital yang efektif.
+          </p>
+        </div>
+
+        <!-- Overview + Image -->
+        <div class="grid lg:grid-cols-2 gap-16 items-center mb-20">
+          <!-- Text Content -->
+          <div>
+            <h3 class="text-2xl font-semibold mb-6">Who We Are</h3>
+
+            <p class="text-white/60 leading-relaxed mb-4">
+              MyWebsite bergerak di bidang pengembangan sistem informasi,
+              aplikasi web, dan solusi berbasis cloud yang scalable dan secure.
+            </p>
+
+            <p class="text-white/60 leading-relaxed mb-4">
+              Kami mengutamakan clean architecture, security-first mindset,
+              serta pengalaman pengguna yang optimal dalam setiap proyek.
+            </p>
+
+            <p class="text-white/60 leading-relaxed">
+              Dengan pengalaman mengelola berbagai proyek skala kecil hingga
+              enterprise, kami siap menjadi mitra teknologi jangka panjang bagi
+              organisasi Anda.
+            </p>
+          </div>
+
+          <!-- Image -->
+          <div
+            class="rounded-2xl overflow-hidden border border-white/5 shadow-xl"
+          >
+            <img src="img/meeting.jpg" class="w-full object-cover" />
+          </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-20 text-center">
+          <div class="bg-navyCard p-8 rounded-2xl border border-white/5">
+            <h4 class="text-3xl font-bold text-accent mb-2">200+</h4>
+            <p class="text-white/50 text-sm">Projects Completed</p>
+          </div>
+
+          <div class="bg-navyCard p-8 rounded-2xl border border-white/5">
+            <h4 class="text-3xl font-bold text-accent mb-2">80+</h4>
+            <p class="text-white/50 text-sm">Clients</p>
+          </div>
+
+          <div class="bg-navyCard p-8 rounded-2xl border border-white/5">
+            <h4 class="text-3xl font-bold text-accent mb-2">25+</h4>
+            <p class="text-white/50 text-sm">Team Members</p>
+          </div>
+
+          <div class="bg-navyCard p-8 rounded-2xl border border-white/5">
+            <h4 class="text-3xl font-bold text-accent mb-2">5+</h4>
+            <p class="text-white/50 text-sm">Years Experience</p>
+          </div>
+        </div>
+
+        <!-- Vision & Mission -->
+        <div class="grid md:grid-cols-2 gap-10">
+          <div
+            class="bg-navyCard p-10 rounded-2xl border border-white/5 shadow-lg"
+          >
+            <h3 class="text-xl font-semibold mb-4 text-accent">Our Vision</h3>
+            <p class="text-white/60 leading-relaxed">
+              Menjadi perusahaan teknologi yang terpercaya dan inovatif dalam
+              menghadirkan solusi digital modern yang scalable, secure, dan
+              berorientasi pada kebutuhan pengguna.
+            </p>
+          </div>
+
+          <div
+            class="bg-navyCard p-10 rounded-2xl border border-white/5 shadow-lg"
+          >
+            <h3 class="text-xl font-semibold mb-4 text-accent">Our Mission</h3>
+            <ul class="space-y-3 text-white/60">
+              <li>• Mengembangkan produk digital berkualitas tinggi</li>
+              <li>• Menerapkan best practice dalam arsitektur sistem</li>
+              <li>• Memberikan pengalaman pengguna yang optimal</li>
+              <li>• Menjalin kemitraan jangka panjang berbasis kepercayaan</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEAM SECTION ================= -->
+    <section class="bg-navy py-24 px-6">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="font-display text-3xl mb-14 text-center">Meet Our Team</h2>
+
+        <div class="grid md:grid-cols-4 gap-8 text-center">
+          <div class="bg-navyCard p-6 rounded-2xl border border-white/5">
+            <img
+              src="img/nova1.jpg"
+              class="w-24 h-24 rounded-full mx-auto mb-4 object-cover"
+            />
+            <h3 class="font-semibold">Nova Eryanto</h3>
+            <p class="text-white/50 text-sm">Founder & Developer</p>
+          </div>
+
+          <div class="bg-navyCard p-6 rounded-2xl border border-white/5">
+            <img
+              src="img/sari1.jpg"
+              class="w-24 h-24 rounded-full mx-auto mb-4 object-cover"
+            />
+            <h3 class="font-semibold">Sarinem</h3>
+            <p class="text-white/50 text-sm">UI/UX Designer</p>
+          </div>
+
+          <div class="bg-navyCard p-6 rounded-2xl border border-white/5">
+            <img
+              src="img/santoso1.jpg"
+              class="w-24 h-24 rounded-full mx-auto mb-4 object-cover"
+            />
+            <h3 class="font-semibold">Budi Santoso</h3>
+            <p class="text-white/50 text-sm">Backend Engineer</p>
+          </div>
+
+          <div class="bg-navyCard p-6 rounded-2xl border border-white/5">
+            <img
+              src="img/rina1.jpg"
+              class="w-24 h-24 rounded-full mx-auto mb-4 object-cover"
+            />
+            <h3 class="font-semibold">Rina Wijaya</h3>
+            <p class="text-white/50 text-sm">Product Manager</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PORTFOLIO (UPDATED) ================= -->
+    <section id="portfolio" class="bg-navySoft py-24 px-6">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="font-display text-3xl mb-14">Featured Projects</h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-navyCard rounded-2xl overflow-hidden border border-white/5"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200"
+              class="h-48 w-full object-cover"
+            />
+            <div class="p-6">
+              <h3 class="font-semibold mb-2">Enterprise Dashboard</h3>
+              <p class="text-white/50 text-sm mb-4">
+                Sistem monitoring dan analitik real-time untuk perusahaan skala
+                besar.
+              </p>
+              <span
+                class="bg-accent/10 text-accent px-3 py-1 text-xs rounded-full"
+                >Web System</span
+              >
+            </div>
+          </div>
+
+          <div
+            class="bg-navyCard rounded-2xl overflow-hidden border border-white/5"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1523474253046-8cd2748b5fd2?w=1200"
+              class="h-48 w-full object-cover"
+            />
+            <div class="p-6">
+              <h3 class="font-semibold mb-2">E-Commerce Platform</h3>
+              <p class="text-white/50 text-sm mb-4">
+                Marketplace modern dengan sistem pembayaran dan manajemen produk
+                lengkap.
+              </p>
+              <span
+                class="bg-accent/10 text-accent px-3 py-1 text-xs rounded-full"
+                >Commerce</span
+              >
+            </div>
+          </div>
+
+          <div
+            class="bg-navyCard rounded-2xl overflow-hidden border border-white/5"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?w=1200"
+              class="h-48 w-full object-cover"
+            />
+            <div class="p-6">
+              <h3 class="font-semibold mb-2">Financial Application</h3>
+              <p class="text-white/50 text-sm mb-4">
+                Aplikasi keuangan berbasis web dengan sistem keamanan berlapis.
+              </p>
+              <span
+                class="bg-accent/10 text-accent px-3 py-1 text-xs rounded-full"
+                >FinTech</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MESSAGE US ================= -->
+    <section id="contact" class="bg-navy py-24 px-6">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="font-display text-4xl mb-4">Message Us</h2>
+          <p class="text-white/60 max-w-2xl mx-auto">
+            Punya pertanyaan atau ingin bekerja sama? Kirim pesan kepada kami
+            dan tim kami akan segera menghubungi Anda.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-12 items-start">
+          <!-- FORM -->
+          <div
+            class="bg-navyCard p-10 rounded-2xl border border-white/5 shadow-lg"
+          >
+            <form id="contactForm" class="space-y-6">
+              <div>
+                <label class="text-sm text-white/70 block mb-2"
+                  >Full Name</label
+                >
+                <input
+                  type="text"
+                  class="w-full px-4 py-3 bg-[#0F172A] border border-white/10 rounded-xl text-sm placeholder-white/30 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition"
+                  placeholder="Your name"
+                />
+              </div>
+
+              <div>
+                <label class="text-sm text-white/70 block mb-2"
+                  >Email Address</label
+                >
+                <input
+                  type="email"
+                  class="w-full px-4 py-3 bg-[#0F172A] border border-white/10 rounded-xl text-sm placeholder-white/30 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition"
+                  placeholder="your@email.com"
+                />
+              </div>
+
+              <div>
+                <label class="text-sm text-white/70 block mb-2">Subject</label>
+                <input
+                  type="text"
+                  class="w-full px-4 py-3 bg-[#0F172A] border border-white/10 rounded-xl text-sm placeholder-white/30 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition"
+                  placeholder="Message subject"
+                />
+              </div>
+
+              <div>
+                <label class="text-sm text-white/70 block mb-2">Message</label>
+                <textarea
+                  rows="5"
+                  class="w-full px-4 py-3 bg-[#0F172A] border border-white/10 rounded-xl text-sm placeholder-white/30 focus:border-accent focus:ring-2 focus:ring-accent/20 outline-none transition resize-none"
+                  placeholder="Write your message here..."
+                ></textarea>
+              </div>
+
+              <button
+                class="w-full py-3 bg-accent hover:bg-accentSoft rounded-xl font-semibold transition hover:-translate-y-1 shadow-md"
+              >
+                Send Message →
+              </button>
+            </form>
+            <div
+              id="form-result"
+              class="hidden mt-6 bg-navyCard p-6 rounded-xl border border-white/5"
+            >
+              <h3 class="font-semibold mb-3">Submitted Data:</h3>
+              <div
+                id="result-content"
+                class="text-white/60 text-sm space-y-1"
+              ></div>
+            </div>
+          </div>
+
+          <!-- CONTACT INFO -->
+          <div class="space-y-8">
+            <div class="bg-navyCard p-8 rounded-2xl border border-white/5">
+              <h3 class="font-semibold mb-4">Contact Information</h3>
+              <p class="text-white/50 text-sm mb-2">📍 Jakarta, Indonesia</p>
+              <p class="text-white/50 text-sm mb-2">
+                📧 novaeryanto1129@gmail.com
+              </p>
+              <p class="text-white/50 text-sm">📞 +62 85691372551</p>
+            </div>
+
+            <div class="bg-navyCard p-8 rounded-2xl border border-white/5">
+              <h3 class="font-semibold mb-4">Working Hours</h3>
+              <p class="text-white/50 text-sm mb-2">Monday - Friday</p>
+              <p class="text-white/50 text-sm">09:00 AM - 05:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer
+      class="bg-navy border-t border-white/5 py-6 text-center text-xs text-white/40"
+    >
+      © 2026 Novaeryan — Digital Platform
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
